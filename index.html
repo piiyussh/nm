@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AbhiBus Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="top">
+  <h2>abhibus</h2>
+</div>
+
+<button class="btn" onclick="openHistory()">Booking History</button>
+
+
+<div class="container">
+
+  <!-- LEFT FILTER -->
+  <div class="filter">
+    <h3>Filters</h3>
+
+    <h4>Bus Type</h4>
+    <label><input type="checkbox" id="ac"> AC</label><br>
+    <label><input type="checkbox" id="sleeper"> Sleeper</label>
+
+    <h4>Price</h4>
+    <input type="range" min="500" max="2000" value="2000" id="price">
+    <p>Max ₹<span id="priceValue">2000</span></p>
+  </div>
+
+  <!-- BUS LIST -->
+  <div class="list" id="busList"></div>
+
+</div>
+
+
+<!-- Seat Modal -->
+<div class="modal" id="seatModal">
+  <div class="modal-box">
+    <h3>Select Seats</h3>
+
+    <div class="seats" id="seatContainer"></div>
+
+    <p>Selected Seats: <span id="selectedSeats"></span></p>
+    <p>Total Price: ₹<span id="totalPrice">0</span></p>
+
+    <button class="btn" onclick="openPassenger()">Proceed</button>
+
+    <button class="btn close" onclick="closeSeats()">Close</button>
+  </div>
+</div>
+
+
+<!-- Passenger Modal -->
+<div class="modal" id="passengerModal">
+  <div class="modal-box">
+    <h3>Passenger Details</h3>
+
+    <input id="pname" placeholder="Full Name" class="input"><br><br>
+    <input id="page" placeholder="Age" class="input"><br><br>
+    <input id="pmobile" placeholder="Mobile Number" class="input"><br><br>
+
+    <button class="btn" onclick="goToPayment()">Continue</button>
+    <button class="btn close" onclick="closePassenger()">Cancel</button>
+  </div>
+</div>
+
+
+<!-- Payment Modal -->
+<div class="modal" id="paymentModal">
+  <div class="modal-box">
+    <h3>Payment</h3>
+
+    <p>Seats: <span id="paySeats"></span></p>
+    <p>Total: ₹<span id="payAmount"></span></p>
+
+    <button class="btn" onclick="payNow()">Pay Now</button>
+    <button class="btn close" onclick="closePayment()">Cancel</button>
+  </div>
+</div>
+
+<!-- Ticket Modal -->
+<div class="modal" id="ticketModal">
+  <div class="modal-box" id="ticketBox">
+    <h3>🚌 Bus Ticket</h3>
+    <hr>
+
+    <p><b>Passenger:</b> <span id="tName"></span></p>
+    <p><b>Mobile:</b> <span id="tMobile"></span></p>
+    <p><b>Seats:</b> <span id="tSeats"></span></p>
+    <p><b>Total:</b> ₹<span id="tAmount"></span></p>
+
+    <img id="qr" width="150">
+    <button class="btn" onclick="printTicket()">Print</button>
+    <button class="btn close" onclick="closeTicket()">Close</button>
+  </div>
+</div>
+
+
+<!-- History Modal -->
+<div class="modal" id="historyModal">
+  <div class="modal-box">
+    <h3>My Bookings</h3>
+    <div id="historyList"></div>
+    <button class="btn close" onclick="closeHistory()">Close</button>
+  </div>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>

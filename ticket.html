@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Bus Ticket</title>
+  <style>
+    body { font-family: Arial; background:#f2f2f2; padding:20px; }
+    .ticket { background:white; padding:20px; border-radius:10px; max-width:400px; margin:auto; }
+    h2 { color:#f05a28; text-align:center; }
+  </style>
+</head>
+<body>
+
+<div class="ticket">
+  <h2>🚌 Bus Ticket</h2>
+  <p><b>Bus:</b> <span id="bus"></span></p>
+  <p><b>Route:</b> <span id="route"></span></p>
+  <p><b>Date:</b> <span id="date"></span></p>
+  <p><b>Time:</b> <span id="time"></span></p>
+  <p><b>Passenger:</b> <span id="name"></span></p>
+  <p><b>Mobile:</b> <span id="mobile"></span></p>
+  <p><b>Seats:</b> <span id="seats"></span></p>
+  <p><b>Total:</b> ₹<span id="amount"></span></p>
+</div>
+
+<script>
+  const params = new URLSearchParams(window.location.search);
+
+  document.getElementById("bus").innerText = params.get("BUS");
+  document.getElementById("route").innerText = params.get("ROUTE");
+  document.getElementById("date").innerText = params.get("DATE");
+  document.getElementById("time").innerText = params.get("TIME");
+  document.getElementById("name").innerText = params.get("NAME");
+  document.getElementById("mobile").innerText = params.get("MOBILE");
+  document.getElementById("seats").innerText = params.get("SEATS");
+  document.getElementById("amount").innerText = params.get("AMOUNT");
+</script>
+
+</body>
+</html>

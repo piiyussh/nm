@@ -1,0 +1,132 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #f2f2f2;
+}
+
+.top {
+  background: white;
+  padding: 10px;
+  text-align: center;
+  font-size: 22px;
+  color: #f05a28;
+  font-weight: bold;
+}
+
+.container {
+  display: flex;
+  padding: 15px;
+}
+
+.filter {
+  width: 25%;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.list {
+  width: 75%;
+  margin-left: 15px;
+}
+
+.bus-card {
+  background: white;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.bus-name {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.bus-type {
+  color: gray;
+}
+
+.price {
+  color: red;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.btn {
+  background: #f05a28;
+  color: white;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+}
+
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.modal-box {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+}
+
+.seats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.seat {
+  padding: 10px;
+  background: #ddd;
+  text-align: center;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.seat.selected {
+  background: green;
+  color: white;
+}
+
+.close {
+  background: gray;
+   margin-left: 10px;
+}
+
+
+.seat.booked {
+  background: red;
+  color: white;
+  cursor: not-allowed;
+}
+
+.seat.ladies {
+  background: pink;
+}
+
+.seat.available {
+  background: #ddd;
+}
+
+.input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
